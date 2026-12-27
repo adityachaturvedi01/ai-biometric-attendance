@@ -1,6 +1,6 @@
 # AI Biometric Attendance System 🎓📸
 
-A desktop-based **Computer Vision & Machine Learning Attendance System** developed for the **CBSE Class 12 Artificial Intelligence (Subject Code: 843) Capstone Project**. Built with Python, OpenCV, and Tkinter, this application automates classroom attendance by recognizing students in real-time, syncing records with Excel/CSV rosters, and generating visual attendance analytics.
+A desktop-based **Computer Vision & Machine Learning Attendance System**. Built with Python, OpenCV, and Tkinter, this application automates classroom attendance by recognizing students in real-time, syncing records with Excel/CSV rosters, and generating visual attendance analytics.
 
 ---
 
